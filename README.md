@@ -28,7 +28,7 @@ pip install -r requirements.txt
 ```
 
 ### ② 環境変数の設定
-プロジェクト直下に .env ファイルを作成し、APIキーを設定します（.env.example をご参照ください）。
+プロジェクト直下に .env ファイルを作成し、APIキーを設定します。
 ```
 GEMINI_API_KEY=your_api_key
 ```
@@ -49,3 +49,12 @@ uvicorn main:app --reload
 ```
 streamlit run app_ui.py
 ```
+
+## 4. メンバーと役割分担
+橋本果歩(リーダー)
+・バックエンド（FastAPI）の環境構築および通信連携の実装
+・OllamaおよびGemini APIのハイブリッド処理ロジックの構築
+
+三輪奈々実
+・Streamlitを用いたフロントエンドUIのデザイン・実装
+・起動手順・ドキュメント（README）および提出資料の作成
