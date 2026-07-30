@@ -55,7 +55,9 @@ streamlit run app_ui.py
 橋本果歩(リーダー)
 - バックエンド（FastAPI）の環境構築および通信連携の実装
 - OllamaおよびGemini APIのハイブリッド処理ロジックの構築
+- main.py/Dockerfile/.gitignore
 
 三輪奈々実
 - Streamlitを用いたフロントエンドUIのデザイン・実装
 - 起動手順・ドキュメント（README）および提出資料の作成
+- app_ui.py/gyopi.jpg/requirement.txt
